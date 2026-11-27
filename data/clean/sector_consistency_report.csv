@@ -1,0 +1,195 @@
+year,geo_level,geo_key,total,agriculture,industry,services,sector_sum,difference,status,comparison_assumption
+2016,country,Республика Казахстан,8553376.0,1385530.0,1766257.0,5401589.0,8553376.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2016,region,Акмолинская,416432.0,135496.0,76212.0,204724.0,416432.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2016,region,Актюбинская,408556.0,45896.0,115312.0,247348.0,408556.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2016,region,Алматинская,985347.0,280251.0,126922.0,578174.0,985347.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2016,region,Атырауская,296378.0,10712.0,89450.0,196216.0,296378.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2016,region,Восточно-Казахстанская,684286.0,106934.0,147768.0,429584.0,684286.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2016,region,Жамбылская,501113.0,126315.0,74486.0,300312.0,501113.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2016,region,Западно-Казахстанская,319530.0,73001.0,52796.0,193733.0,319530.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2016,region,Карагандинская,656420.0,32729.0,216027.0,407664.0,656420.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2016,region,Костанайская,493508.0,173322.0,81196.0,238990.0,493508.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2016,region,Кызылординская,328551.0,39579.0,66330.0,222642.0,328551.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2016,region,Мангистауская,277824.0,3141.0,109932.0,164751.0,277824.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2016,region,Павлодарская,401138.0,73661.0,122798.0,204679.0,401138.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2016,region,Северо-Казахстанская,303095.0,102220.0,31303.0,169572.0,303095.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2016,region,Туркестанская,789283.9999999999,,,,,,incomplete,Unspecified sex in aggregate totals represents both sexes
+2016,region,Южно-Казахстанская,,175689.0,193368.0,778187.0,1147244.0,,incomplete,Unspecified sex in aggregate totals represents both sexes
+2016,region,г. Алматы,867898.0,1770.0,156553.0,709575.0,867898.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2016,region,г. Астана,466056.0,4814.0,105804.0,355438.0,466056.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2016,region,г. Шымкент,357960.0,,,,,,incomplete,Unspecified sex in aggregate totals represents both sexes
+2017,country,Республика Казахстан,8585146.0,1318971.0,1704443.0,5561739.0,8585153.0,-7.0,mismatch,Unspecified sex in aggregate totals represents both sexes
+2017,region,Акмолинская,408285.0,128972.0,73911.0,205402.0,408285.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2017,region,Актюбинская,408867.0,39369.0,113014.0,256484.0,408867.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2017,region,Алматинская,988441.0,242176.0,137737.0,608528.0,988441.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2017,region,Атырауская,300105.0,8364.0,89477.0,202271.0,300112.0,-7.0,mismatch,Unspecified sex in aggregate totals represents both sexes
+2017,region,Восточно-Казахстанская,687582.0,105459.0,145547.0,436576.0,687582.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2017,region,Жамбылская,505280.0,145855.0,78168.0,281257.0,505280.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2017,region,Западно-Казахстанская,320221.0,72835.0,52150.0,195236.0,320221.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2017,region,Карагандинская,652352.0,31369.0,210373.0,410610.0,652352.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2017,region,Костанайская,492082.0,154234.0,81872.0,255976.0,492082.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2017,region,Кызылординская,330562.0,30310.0,72257.0,227995.0,330562.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2017,region,Мангистауская,277800.0,2119.0,97532.0,178149.0,277800.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2017,region,Павлодарская,396390.0,69471.0,119440.0,207479.0,396390.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2017,region,Северо-Казахстанская,295157.0,97818.0,31697.0,165642.0,295157.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2017,region,Туркестанская,779102.0000000001,,,,,,incomplete,Unspecified sex in aggregate totals represents both sexes
+2017,region,Южно-Казахстанская,,186172.0,165193.0,783517.0,1134882.0,,incomplete,Unspecified sex in aggregate totals represents both sexes
+2017,region,г. Алматы,889606.0,2493.0,134652.0,752461.0,889606.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2017,region,г. Астана,497534.0,1955.0,101423.0,394156.0,497534.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2017,region,г. Шымкент,355780.0,,,,,,incomplete,Unspecified sex in aggregate totals represents both sexes
+2018,country,Республика Казахстан,8694989.0,1228200.0,1726869.0,5739920.0,8694989.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2018,region,Акмолинская,408697.0,122426.0,75623.0,210648.0,408697.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2018,region,Актюбинская,417561.0,30164.0,117838.0,269559.0,417561.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2018,region,Алматинская,994480.0,205361.0,139950.0,649169.0,994480.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2018,region,Атырауская,304034.0,8042.0,91787.0,204205.0,304034.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2018,region,Восточно-Казахстанская,679048.0,104855.0,146673.0,427520.0,679048.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2018,region,Жамбылская,506975.0,142713.0,77280.0,286982.0,506975.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2018,region,Западно-Казахстанская,320999.0,72558.0,51168.0,197273.0,320999.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2018,region,Карагандинская,653987.0,31294.0,215899.0,406794.0,653987.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2018,region,Костанайская,488166.0,128352.0,84976.0,274838.0,488166.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2018,region,Кызылординская,332940.0,28106.0,65230.0,239604.0,332940.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2018,region,Мангистауская,304723.0,1422.0,101214.0,202087.0,304723.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2018,region,Павлодарская,393340.0,65891.0,117320.0,210129.0,393340.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2018,region,Северо-Казахстанская,296213.0,94616.0,33294.0,168303.0,296213.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2018,region,Туркестанская,789002.0,179831.0,99944.0,509227.0,789002.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2018,region,г. Алматы,911923.0,2801.0,147972.0,761150.0,911923.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2018,region,г. Астана,507473.0,2304.0,101064.0,404105.0,507473.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2018,region,г. Шымкент,385428.0,7464.0,59637.0,318327.0,385428.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2019,country,Республика Казахстан,8780829.0,1184715.0,1730504.0,5865610.0,8780829.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2019,region,Акмолинская,408002.0,118159.0,75963.0,213880.0,408002.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2019,region,Актюбинская,416458.0,29820.0,116834.0,269804.0,416458.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2019,region,Алматинская,990965.0,204396.0,140051.0,646518.0,990965.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2019,region,Атырауская,316264.0,8044.0,93605.0,214615.0,316264.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2019,region,Восточно-Казахстанская,680989.0,103149.0,144046.0,433794.0,680989.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2019,region,Жамбылская,507038.0,143558.0,72837.0,290643.0,507038.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2019,region,Западно-Казахстанская,321662.0,49872.0,57690.0,214100.0,321662.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2019,region,Карагандинская,648934.0,30650.0,219350.0,398934.0,648934.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2019,region,Костанайская,484786.0,123570.0,85859.0,275357.0,484786.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2019,region,Кызылординская,332332.0,27204.0,60759.0,244369.0,332332.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2019,region,Мангистауская,305516.0,1449.0,99811.0,204256.0,305516.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2019,region,Павлодарская,390539.0,63874.0,115928.0,210737.0,390539.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2019,region,Северо-Казахстанская,293351.0,89020.0,33554.0,170777.0,293351.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2019,region,Туркестанская,784339.0,178775.0,99880.0,505684.0,784339.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2019,region,г. Алматы,936544.0,2952.0,152697.0,780895.0,936544.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2019,region,г. Астана,553331.0,3543.0,102691.0,447097.0,553331.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2019,region,г. Шымкент,409779.0,6680.0,58949.0,344150.0,409779.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2020,country,Республика Казахстан,8732040.0,1175118.0,1720083.0,5836839.0,8732040.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2020,region,Акмолинская,398007.0,115298.0,71521.0,211188.0,398007.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2020,region,Актюбинская,416411.0,33404.0,114920.0,268087.0,416411.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2020,region,Алматинская,974048.0,201327.0,140466.0,632255.0,974048.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2020,region,Атырауская,314532.0,8031.0,92958.0,213543.0,314532.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2020,region,Восточно-Казахстанская,669450.0,102525.0,141076.0,425849.0,669450.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2020,region,Жамбылская,503804.0,139409.0,72943.0,291452.0,503804.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2020,region,Западно-Казахстанская,321020.0,49195.0,58263.0,213562.0,321020.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2020,region,Карагандинская,641775.0,37313.0,217947.0,386515.0,641775.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2020,region,Костанайская,466331.0,117412.0,84968.0,263951.0,466331.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2020,region,Кызылординская,329431.0,28526.0,59619.0,241286.0,329431.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2020,region,Мангистауская,308446.0,2775.0,103074.0,202597.0,308446.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2020,region,Павлодарская,387131.0,62860.0,107639.0,216632.0,387131.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2020,region,Северо-Казахстанская,289293.0,86087.0,35242.0,167964.0,289293.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2020,region,Туркестанская,779364.0,177642.0,98966.0,502756.0,779364.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2020,region,г. Алматы,959309.0,3112.0,158387.0,797810.0,959309.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2020,region,г. Астана,563432.0,3423.0,104237.0,455772.0,563432.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2020,region,г. Шымкент,410256.0,6559.0,58077.0,345620.0,410256.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2021,country,Республика Казахстан,8807113.0,1176382.0,1739381.0,5891350.0,8807113.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2021,region,Акмолинская,397040.0,113989.0,72777.0,210274.0,397040.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2021,region,Актюбинская,419795.0,33379.0,116169.0,270247.0,419795.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2021,region,Алматинская,972990.0,199961.0,141420.0,631609.0,972990.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2021,region,Атырауская,317739.0,8165.0,94385.0,215189.0,317739.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2021,region,Восточно-Казахстанская,668307.0,101600.0,139576.0,427131.0,668307.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2021,region,Жамбылская,502660.0,135938.0,71787.0,294935.0,502660.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2021,region,Западно-Казахстанская,322262.0,49108.0,58012.0,215142.0,322262.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2021,region,Карагандинская,643356.0,35747.0,213803.0,393806.0,643356.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2021,region,Костанайская,475216.0,120657.0,85260.0,269299.0,475216.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2021,region,Кызылординская,330079.0,29364.0,58892.0,241823.0,330079.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2021,region,Мангистауская,331672.0,4392.0,105772.0,221508.0,331672.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2021,region,Павлодарская,383735.0,61363.0,106932.0,215440.0,383735.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2021,region,Северо-Казахстанская,287250.0,84381.0,34956.0,167913.0,287250.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2021,region,Туркестанская,777623.0,184550.0,106686.0,486387.0,777623.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2021,region,г. Алматы,982774.0,3652.0,162354.0,816768.0,982774.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2021,region,г. Астана,580298.0,3725.0,113045.0,463528.0,580298.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2021,region,г. Шымкент,414317.0,6411.0,57555.0,350351.0,414317.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2022,country,Республика Казахстан,8971539.0,1108900.0,1780060.0,6082579.0,8971539.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2022,region,Абай,287096.0,43593.0,37978.0,205525.0,287096.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2022,region,Акмолинская,421377.0,105858.0,81168.0,234351.0,421377.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2022,region,Актюбинская,424700.0,30726.0,121420.0,272554.0,424700.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2022,region,Алматинская,697679.0,124409.0,115097.0,458173.0,697679.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2022,region,Атырауская,326683.0,8198.0,98506.0,219979.0,326683.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2022,region,Восточно-Казахстанская,366507.0,47533.0,97955.0,221019.0,366507.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2022,region,Жамбылская,539517.0,140217.0,79434.0,319866.0,539517.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2022,region,Жетісу,319714.0,62455.0,41828.0,215431.0,319714.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2022,region,Западно-Казахстанская,330922.0,47321.0,62857.0,220744.0,330922.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2022,region,Карагандинская,534829.0,24421.0,175665.0,334743.0,534829.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2022,region,Костанайская,453848.0,107367.0,84642.0,261839.0,453848.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2022,region,Кызылординская,330133.0,27291.0,58507.0,244335.0,330133.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2022,region,Мангистауская,332712.0,2909.0,103870.0,225933.0,332712.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2022,region,Павлодарская,384185.0,61379.0,107915.0,214891.0,384185.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2022,region,Северо-Казахстанская,279078.0,78745.0,37389.0,162944.0,279078.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2022,region,Туркестанская,792167.0,177857.0,100343.0,513967.0,792167.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2022,region,г. Алматы,997963.0,3858.0,155450.0,838655.0,997963.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2022,region,г. Астана,625512.0,4454.0,121206.0,499852.0,625512.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2022,region,г. Шымкент,426058.0,6600.0,57451.0,362007.0,426058.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2022,region,Ұлытау,100859.0,3697.0,41390.0,55772.0,100859.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2023,country,Республика Казахстан,9081920.0,1078720.0,1763792.0,6239408.0,9081920.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2023,region,Абай,292461.0,28009.0,44695.0,219757.0,292461.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2023,region,Акмолинская,407078.0,103252.0,78858.0,224968.0,407078.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2023,region,Актюбинская,434939.0,34061.0,120143.0,280735.0,434939.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2023,region,Алматинская,704754.0,127427.0,114618.0,462709.0,704754.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2023,region,Атырауская,335132.0,8346.0,96757.0,230029.0,335132.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2023,region,Восточно-Казахстанская,368832.0,38196.0,96325.0,234311.0,368832.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2023,region,Жамбылская,543678.0,139304.0,79143.0,325231.0,543678.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2023,region,Жетісу,309252.0,40321.0,39637.0,229294.0,309252.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2023,region,Западно-Казахстанская,333305.0,46176.0,59762.0,227367.0,333305.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2023,region,Карагандинская,535799.0,37994.0,165482.0,332323.0,535799.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2023,region,Костанайская,449548.0,101090.0,86842.0,261616.0,449548.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2023,region,Кызылординская,331480.0,26939.0,58851.0,245690.0,331480.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2023,region,Мангистауская,336747.0,3596.0,103749.0,229402.0,336747.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2023,region,Павлодарская,385155.0,60782.0,107603.0,216770.0,385155.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2023,region,Северо-Казахстанская,274530.0,74406.0,37174.0,162950.0,274530.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2023,region,Туркестанская,800598.0,187705.0,98365.0,514528.0,800598.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2023,region,г. Алматы,1045505.0000000001,3272.0,149749.0,892484.0,1045505.0,1.1641532182693481e-10,match,Unspecified sex in aggregate totals represents both sexes
+2023,region,г. Астана,658663.0,5005.0,126725.0,526933.0,658663.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2023,region,г. Шымкент,433531.0,7780.0,58726.0,367025.0,433531.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2023,region,Ұлытау,100933.0,5059.0,40588.0,55286.0,100933.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2024,country,Республика Казахстан,9214184.0,1027851.0,1823276.0,6363057.0,9214184.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2024,region,Абай,292342.0,31642.0,45627.0,215073.0,292342.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2024,region,Акмолинская,401827.0,89489.0,81073.0,231265.0,401827.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2024,region,Актюбинская,457857.0,31198.0,131345.0,295314.0,457857.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2024,region,Алматинская,722267.0,129266.0,124354.0,468647.0,722267.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2024,region,Атырауская,347788.0,8737.0,95118.0,243933.0,347788.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2024,region,Восточно-Казахстанская,367038.0,34962.0,99443.0,232633.0,367038.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2024,region,Жамбылская,544832.0,139572.0,78575.0,326685.0,544832.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2024,region,Жетісу,296698.0,34731.0,46301.0,215666.0,296698.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2024,region,Западно-Казахстанская,336811.0,45381.0,57858.0,233572.0,336811.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2024,region,Карагандинская,542672.0,29366.0,171575.0,341731.0,542672.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2024,region,Костанайская,439308.0,87175.0,90248.0,261885.0,439308.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2024,region,Кызылординская,334499.0,26773.0,60548.0,247178.0,334499.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2024,region,Мангистауская,347428.0,4634.0,105413.0,237381.0,347428.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2024,region,Павлодарская,386143.0,60621.0,107116.0,218406.0,386143.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2024,region,Северо-Казахстанская,267702.0,64285.0,37865.0,165552.0,267702.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2024,region,Туркестанская,817137.0,188692.0,102851.0,525594.0,817137.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2024,region,г. Алматы,1083048.0,4988.0,155586.0,922474.0,1083048.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2024,region,г. Астана,685103.0,5128.0,133146.0,546829.0,685103.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2024,region,г. Шымкент,446369.0,7871.0,57687.0,380811.0,446369.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2024,region,Ұлытау,97315.0,3340.0,41547.0,52428.0,97315.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2025,country,Республика Казахстан,9320639.0,985900.0,1804177.0,6530562.0,9320639.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2025,region,Абай,295870.0,31025.0,44309.0,220536.0,295870.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2025,region,Акмолинская,400109.0,88222.0,81210.0,230677.0,400109.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2025,region,Актюбинская,462617.0,25266.0,129321.0,308030.0,462617.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2025,region,Алматинская,738714.0,128473.0,124722.0,485519.0,738714.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2025,region,Атырауская,351970.0,8551.0,92207.0,251212.0,351970.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2025,region,Восточно-Казахстанская,364493.0,31427.0,103026.0,230040.0,364493.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2025,region,Жамбылская,517145.0,137398.0,72559.0,307188.0,517145.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2025,region,Жетісу,294093.0,34997.0,34827.0,224269.0,294093.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2025,region,Западно-Казахстанская,340153.0,43561.0,59062.0,237530.0,340153.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2025,region,Карагандинская,513380.0,26498.0,159707.0,327175.0,513380.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2025,region,Костанайская,430714.0,78280.0,90684.0,261750.0,430714.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2025,region,Кызылординская,336050.0,16259.0,59469.0,260322.0,336050.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2025,region,Мангистауская,372084.0,7021.0,108463.0,256600.0,372084.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2025,region,Павлодарская,383059.0,60239.0,105884.0,216936.0,383059.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2025,region,Северо-Казахстанская,254945.0,57919.0,37587.0,159439.0,254945.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2025,region,Туркестанская,830550.0,189007.0,106359.0,535184.0,830550.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2025,region,г. Алматы,1120925.0,5777.0,163359.0,951789.0,1120925.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2025,region,г. Астана,764860.0,5801.0,131360.0,627699.0,764860.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2025,region,г. Шымкент,453406.0,7812.0,60195.0,385399.0,453406.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
+2025,region,Ұлытау,95502.0,2367.0,39867.0,53268.0,95502.0,0.0,match,Unspecified sex in aggregate totals represents both sexes
