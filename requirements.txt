@@ -1,0 +1,9 @@
+pandas
+numpy
+openpyxl
+matplotlib
+geopandas
+requests
+ipython
+ipykernel
+pytest
