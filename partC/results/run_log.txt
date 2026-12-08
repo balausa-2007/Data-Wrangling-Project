@@ -1,0 +1,66 @@
+{
+  "polygons_used": 99,
+  "districts_2025": 226,
+  "districts_2025_with_polygon": 98,
+  "districts_2025_with_population": 211,
+  "cluster_k": 4,
+  "silhouette_by_k": {
+    "2": 0.363,
+    "3": 0.38,
+    "4": 0.342,
+    "5": 0.316,
+    "6": 0.324,
+    "7": 0.331,
+    "8": 0.321
+  },
+  "cluster_bootstrap_ARI_mean": 0.813,
+  "cluster_bootstrap_ARI_p5": 0.625,
+  "cluster_sizes": {
+    "Industry-heavy": 36,
+    "Agrarian": 72,
+    "Service-dominated": 51,
+    "Mixed": 56
+  }
+}
+    year variable weights   n  islands       I     E_I       z   p_sim
+0   2017   sh_svc    knn5  99        0  0.3149 -0.0102  5.5986  0.0001
+1   2017  sh_agri    knn5  99        0  0.5096 -0.0102  8.9311  0.0001
+2   2017   sh_ind    knn5  99        0  0.4064 -0.0102  7.1773  0.0001
+3   2017   sh_svc   queen  99        3  0.3387 -0.0102  3.8479  0.0001
+4   2017  sh_agri   queen  99        3  0.5913 -0.0102  6.6116  0.0001
+5   2017   sh_ind   queen  99        3  0.4983 -0.0102  5.6152  0.0001
+6   2025   sh_svc    knn5  98        0  0.3807 -0.0103  6.6005  0.0001
+7   2025  sh_agri    knn5  98        0  0.5171 -0.0103  8.9672  0.0001
+8   2025   sh_ind    knn5  98        0  0.2997 -0.0103  5.2462  0.0001
+9   2025   sh_svc   queen  98        2  0.3525 -0.0103  3.9932  0.0002
+10  2025  sh_agri   queen  98        2  0.5956 -0.0103  6.6154  0.0001
+11  2025   sh_ind   queen  98        2  0.4042 -0.0103  4.5781  0.0001
+  variable  I_resid   p_sim   n
+0   sh_svc  -0.1074  0.0355  98
+1  sh_agri  -0.0449  0.2899  98
+2   sh_ind   0.0218  0.2729  98
+          n  agri   ind   svc  female  median_emp               name
+cluster                                                             
+0        36   7.1  36.7  56.2    45.9     23551.5     Industry-heavy
+1        72  39.9   8.4  51.7    46.2      9605.5           Agrarian
+2        51   7.1  17.4  75.5    49.6    104581.0  Service-dominated
+3        56  18.9  14.3  66.8    43.8     17182.5              Mixed
+                      sector  ...  n_candidates
+0                Agriculture  ...           138
+1  Industry and construction  ...           131
+2                   Services  ...           214
+
+[3 rows x 4 columns]
+                       sector                          method    n  spearman  perm_p  precision_at_10  random_expected_p10
+0                 Agriculture  Baseline A: largest employment  134    -0.018   0.832              0.0                0.075
+1                 Agriculture       Baseline B: highest share  134    -0.141   0.096              0.0                0.075
+2                 Agriculture                Past growth only  119    -0.108   0.241              0.2                0.084
+3                 Agriculture                 Composite score  134    -0.207   0.023              0.0                0.075
+4   Industry and construction  Baseline A: largest employment  109     0.020   0.833              0.0                0.092
+5   Industry and construction       Baseline B: highest share  109    -0.171   0.076              0.0                0.092
+6   Industry and construction                Past growth only   90    -0.184   0.072              0.1                0.111
+7   Industry and construction                 Composite score  109    -0.219   0.029              0.0                0.092
+8                    Services  Baseline A: largest employment  179     0.187   0.013              0.0                0.056
+9                    Services       Baseline B: highest share  179     0.075   0.318              0.1                0.056
+10                   Services                Past growth only  162     0.021   0.804              0.0                0.062
+11                   Services                 Composite score  179     0.050   0.497              0.1                0.056

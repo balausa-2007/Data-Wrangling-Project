@@ -1,0 +1,10 @@
+﻿action,affected_rows,detail
+exact_duplicate_rows,0,Only identical rows removed
+source_cell_conflicts,0,Retained for review
+unit_conversion,139254,Thousands multiplied by 1000; original retained
+unknown_unit,2345,No guessed units; review before aggregation
+missing_values,51405,NaN and original flags preserved
+formula_cells,1908,Retained with original flag
+unmapped_geography,443,Not inferred; review source dimensions
+negative_values,0,"Flag only, no removal"
+percent_out_of_range,1,"Flag only, no removal"

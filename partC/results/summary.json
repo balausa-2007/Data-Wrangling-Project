@@ -1,0 +1,24 @@
+{
+  "polygons_used": 99,
+  "districts_2025": 226,
+  "districts_2025_with_polygon": 98,
+  "districts_2025_with_population": 211,
+  "cluster_k": 4,
+  "silhouette_by_k": {
+    "2": 0.363,
+    "3": 0.38,
+    "4": 0.342,
+    "5": 0.316,
+    "6": 0.324,
+    "7": 0.331,
+    "8": 0.321
+  },
+  "cluster_bootstrap_ARI_mean": 0.813,
+  "cluster_bootstrap_ARI_p5": 0.625,
+  "cluster_sizes": {
+    "Industry-heavy": 36,
+    "Agrarian": 72,
+    "Service-dominated": 51,
+    "Mixed": 56
+  }
+}

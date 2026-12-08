@@ -1,0 +1,5 @@
+cluster,n,agri,ind,svc,female,median_emp,name
+0,36,7.06,36.7,56.25,45.89,23551.5,Industry-heavy
+1,72,39.85,8.42,51.73,46.22,9605.5,Agrarian
+2,51,7.06,17.42,75.52,49.61,104581.0,Service-dominated
+3,56,18.94,14.31,66.76,43.8,17182.5,Mixed

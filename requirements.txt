@@ -7,3 +7,9 @@ requests
 ipython
 ipykernel
 pytest
+scipy
+scikit-learn
+libpysal
+esda
+python-docx
+seaborn
